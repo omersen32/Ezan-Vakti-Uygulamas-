@@ -1,0 +1,25 @@
+{
+  "name": "ezan-vakti",
+  "productName": "Ezan Vakti",
+  "version": "1.0.0",
+  "description": "Diyanet ezan vakitlerini gösteren, yaklaşan vakte geri sayım yapan küçük sistem tepsisi uygulaması",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "icons": "node scripts/make-icons.js",
+    "dist": "npx --yes electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0"
+  },
+  "build": {
+    "appId": "com.ezanvakti.tray",
+    "productName": "Ezan Vakti",
+    "files": ["main.js", "preload.js", "lib/**", "renderer/**", "assets/**"],
+    "mac": { "category": "public.app-category.lifestyle", "extendInfo": { "LSUIElement": true } },
+    "win": { "target": "nsis" },
+    "linux": { "target": "AppImage", "category": "Utility" }
+  }
+}

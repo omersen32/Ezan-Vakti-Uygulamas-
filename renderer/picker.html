@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
+  <title>Konum Seç</title>
+  <link rel="stylesheet" href="picker.css">
+</head>
+<body>
+  <main>
+    <h1>Ezan vakti konumu</h1>
+    <label>İl
+      <select id="city" disabled><option>Yükleniyor…</option></select>
+    </label>
+    <label>İlçe
+      <select id="district" disabled><option>—</option></select>
+    </label>
+    <p id="msg" role="status"></p>
+    <div class="actions">
+      <button id="cancel" type="button" class="secondary">Vazgeç</button>
+      <button id="save" type="button" disabled>Kaydet</button>
+    </div>
+  </main>
+  <script src="picker.js"></script>
+</body>
+</html>
